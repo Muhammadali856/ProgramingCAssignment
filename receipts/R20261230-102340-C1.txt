@@ -1,8 +1,0 @@
-
-============== FRUIT SHOP RECEIPT ==============
-Receipt: R20261230-102340-C1
-Counter: 1
-Cashier: cashier 001
-Product                Qty  Unit(RM) Total(RM)
-Apple                    3      1.50      4.50
-TOTAL: RM 4.50

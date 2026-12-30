@@ -38,7 +38,9 @@ sales records, and sales reports.
 Fruit-Sales-Management/
 |-- main.c
 |-- .gitignore
-`-- README.md
+|-- README.md
+|-- receipts/
+|-- assets/
 ```
 
 Runtime files are created automatically:
@@ -48,7 +50,6 @@ products.dat
 assistants.dat
 cashiers.dat
 sales.txt
-receipts/
 ```
 
 ## Requirements
