@@ -3,17 +3,4 @@
 *.obj
 *.o
 
-# Runtime data
-*.dat
-sales.txt
-
-# Generated receipts
-receipts/*.txt
-receipts/*.tmp
-
-# Keep the receipts folder
-!receipts/.gitkeep
-
-# Editor files
 .vscode/*
-!.vscode/tasks.json
